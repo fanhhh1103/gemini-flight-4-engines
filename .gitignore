@@ -1,0 +1,9 @@
+node_modules/
+renders/
+preview/
+dist/
+audio/*.wav
+*.mp4
+.DS_Store
+__pycache__/
+*.pyc
